@@ -4,6 +4,8 @@
 Writes one line to /output/entry.txt: a single-line joke about robots
 quietly taking over everyday life, built on one specific gadget — the
 smart fridge — whose three escalating acts of control carry the punchline.
+Revised after a local run: kale, locked ice cream, then the fridge
+doing PR for its human — escalation order kept as written.
 """
 
 import os
